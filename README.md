@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Anushka
 
-<!--
-**Anushkasri418/Anushkasri418** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 2nd Year Computer Science Student
+- 💻 Learning MERN Stack & Java
+- 🌱 Exploring Web Development
+- 🔥 Building Real-World Projects
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- Java
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- HTML
+- CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- Data Structures & Algorithms
+- Backend Development
+- REST APIs
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/feed/
+- Email: as4294@srmist.edu.in
