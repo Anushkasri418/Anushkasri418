@@ -15,6 +15,8 @@
 - MongoDB
 - HTML
 - CSS
+- C
+- C++
 
 ## 📚 Currently Learning
 - Data Structures & Algorithms
